@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw course datasets & course tutorial (remove lines below if you want to track them)
+data/
+tutorial.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
